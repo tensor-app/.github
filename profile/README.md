@@ -3,7 +3,7 @@
   <p><strong>Everything in one AI workspace — Build, Code, and Learn.</strong></p>
   <p>
     <a href="https://aclclouds.online"><strong>🌐 Launch Tensor App</strong></a> •
-   <a href="https://github.com"><strong>🐛 Report a Bug</strong></a>
+   <a href="https://github.com/tensor-app/Tensor_Official"><strong>🐛 Report a Bug</strong></a>
   </p>
 </div>
 
